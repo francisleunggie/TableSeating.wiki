@@ -1,7 +1,9 @@
 Courtesy of TopCoder - 
 
 The TableSeating Problem
+
 Outputs:
+
 Start - Mon Oct 17 02:09:10 GMT+08:00 2016, took 8012895 ms: Main: output now at 52.28267852227195, tabPerCust=1, end at Mon Oct 17 04:22:43 GMT+08:00 2016
 Start - Mon Oct 17 04:22:43 GMT+08:00 2016, took 523926 ms: Main: output now at 105.54640601979484, tabPerCust=2, end at Mon Oct 17 04:31:27 GMT+08:00 2016
 Start - Mon Oct 17 04:31:27 GMT+08:00 2016, took 41011 ms: Main: output now at 161.11162023313688, tabPerCust=3, end at Mon Oct 17 04:32:08 GMT+08:00 2016
